@@ -47,3 +47,7 @@ Bella Massa should:
 * Limit employee access strictly to the information necessary for their roles.
 * Change default credentials on equipment and systems.
 * Regularly review who has access to company accounts.
+
+---
+
+<img width="1000" height="558" alt="threat-scenario-03" src="https://github.com/user-attachments/assets/c3e33305-cda2-49e3-8b44-bb9a090a05b7" />
