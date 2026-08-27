@@ -58,4 +58,4 @@ Bella Massa should:
 
 ---
 
-<img width="1376" height="768" alt="threat-scenario-01" src="https://github.com/user-attachments/assets/8bc37d35-958f-4619-8132-e196032b1080" />
+<img width="1000" height="558" alt="threat-scenario-01" src="https://github.com/user-attachments/assets/8bc37d35-958f-4619-8132-e196032b1080" />
