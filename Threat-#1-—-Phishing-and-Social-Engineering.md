@@ -55,3 +55,7 @@ Bella Massa should:
 # Multi-Factor Authentication (MFA)
 
 **MFA** is an additional layer of security that requires more than one method to confirm a person's identity, such as a password and a verification code.
+
+---
+
+<img width="1376" height="768" alt="threat-scenario-01" src="https://github.com/user-attachments/assets/8bc37d35-958f-4619-8132-e196032b1080" />
